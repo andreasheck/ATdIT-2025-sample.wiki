@@ -4,7 +4,9 @@
 
 # Design des Start-up Angebots 
 Project summary: 
+
 What is the value in which process for which users...
+
 What is the software doing...
 
 ![Tourist in Space](https://room.eu.com/images/contents/issue8-the-promise-of-space-tourism.jpg)  
